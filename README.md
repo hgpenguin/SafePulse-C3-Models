@@ -6,7 +6,9 @@
 
 Nhìn mặt OLED với cổng ESP32-C3 hướng lên trên. Hai nút trắng gắn vào mặt trong nắp, HỦY bên trái và SOS bên phải. Mỗi nút có hai dây xuống bo. Xoay PCB để xem mạch sạc TP4056, MAX30102 và pin ở mặt dưới. Trong 3DViewer.net, chọn biểu tượng mắt bên cạnh tên linh kiện để ẩn hoặc hiện chi tiết.
 
-**Mặt hiển thị OLED cách mặt dưới mắt MAX30102 đúng 35 mm.** Lòng vỏ cao 35 mm. Đáy dày 2 mm và nắp dày 2,4 mm, nên vỏ cao 39,4 mm, tính cả đầu nút là 40 mm. Mắt quang nằm trong cửa đáy 13 × 10 mm, lùi 2 mm so với mặt ngoài. Cần thử độ tiếp xúc trên cổ tay trước khi chốt đáy.
+**Mặt hiển thị OLED cách mặt dưới mắt MAX30102 đúng 35 mm.** Lòng vỏ cao 35 mm. Đáy dày 2 mm và nắp dày 2,4 mm, nên vỏ cao 39,4 mm, tính cả đầu nút là 40 mm. Mắt quang nằm trong cửa đáy 20 × 15 mm, lùi 2 mm so với mặt ngoài. Cần thử độ tiếp xúc trên cổ tay trước khi chốt đáy.
+
+Cửa OLED thông suốt 28 × 17 mm, mép vát ngoài 30 × 19 mm. Cửa MAX30102 thông suốt 20 × 15 mm, bo góc R1. Tâm cách mép PCB phía pin 36,5 mm và cách hai cạnh theo chiều rộng 25 mm. Mép cửa cách mép bo phía pin 26,5 mm, phía đối diện 28,5 mm, hai phía còn lại 17,5 mm. Các số 28, 30, 19 và 20 mm được hiểu là khoảng cách từ mép PCB tới vùng cần để hở 17 × 11 mm. Cửa bao cả hai cách đặt cạnh 19 và 20 mm, chừa thêm 1,5 mm ở mỗi phía theo đường thẳng. Bo con 20,3 × 15,2 mm nằm bên trong vỏ.
 
 Tạm chia theo ảnh thành 20,9 mm từ mặt trên PCB lên OLED, PCB dày 1,6 mm và 12,5 mm từ mặt dưới PCB xuống mắt quang. Đế cắm 7 chân tạo khoảng cách 9,4 mm giữa bo chính và bo MAX30102. OLED đặt trên bốn trụ của nắp, cao hơn các module còn lại, dùng cáp mềm 4 dây. Vị trí trụ, chiều cao đế và đầu cắm cần đối chiếu với linh kiện thật.
 
