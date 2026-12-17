@@ -2,6 +2,8 @@
 
 [Xem đồng hồ đã lắp](https://3dviewer.net/#model=https://raw.githubusercontent.com/hgpenguin/SafePulse-C3-Models/main/V2/Assembled.glb) · [Xem PCB và linh kiện](https://3dviewer.net/#model=https://raw.githubusercontent.com/hgpenguin/SafePulse-C3-Models/main/V2/PCB.glb) · [Xem mô hình tách lớp](https://3dviewer.net/#model=https://raw.githubusercontent.com/hgpenguin/SafePulse-C3-Models/main/V2/Exploded.glb)
 
+**Cụm PCB đã lắp là 75 × 50 × 35 mm.** Các module và hai miệng USB nằm trong bốn mép bo. Khoang chính 76,6 × 52,2 × 35 mm chừa 0,8 mm mỗi bên theo chiều dài và 1,1 mm mỗi bên theo chiều rộng trước khi tính gờ đỡ. Thân đóng nắp 87,4 × 57,2 × 39,4 mm, tính cả tai dây và đầu nút là 87,4 × 74 × 40 mm. Vị trí từng module và lỗ bắt vẫn là ước lượng theo ảnh.
+
 Nhìn mặt OLED với cổng ESP32-C3 hướng lên trên. Hai nút trắng gắn vào mặt trong nắp, HỦY bên trái và SOS bên phải. Mỗi nút có hai dây xuống bo. Xoay PCB để xem mạch sạc TP4056, MAX30102 và pin ở mặt dưới. Trong 3DViewer.net, chọn biểu tượng mắt bên cạnh tên linh kiện để ẩn hoặc hiện chi tiết.
 
 **Mặt hiển thị OLED cách mặt dưới mắt MAX30102 đúng 35 mm.** Lòng vỏ cao 35 mm. Đáy dày 2 mm và nắp dày 2,4 mm, nên vỏ cao 39,4 mm, tính cả đầu nút là 40 mm. Mắt quang nằm trong cửa đáy 13 × 10 mm, lùi 2 mm so với mặt ngoài. Cần thử độ tiếp xúc trên cổ tay trước khi chốt đáy.
@@ -10,7 +12,8 @@ Tạm chia theo ảnh thành 20,9 mm từ mặt trên PCB lên OLED, PCB dày 1,
 
 | Linh kiện | Kích thước trong mô hình |
 | --- | --- |
-| PCB chính | 75 × 50 mm |
+| PCB chính | 75 × 50 mm, dày giả định 1,6 mm |
+| Cụm PCB gồm các module | 75 × 50 × 35 mm |
 | OLED SSD1306 | 0,96 inch, vùng hiển thị 21,8 × 10,9 mm |
 | MAX30102 | 20,3 × 15,2 × 1,6 mm |
 | GY-521 / MPU6050 | 20,3 × 15,6 × 1,6 mm, hai lỗ Ø3 mm cách tâm 15,3 mm |
